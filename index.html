@@ -557,6 +557,16 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 .hero-copy-intro strong{font-weight:600;color:var(--brown)}
 @media(max-width:899px){.hero-copy{gap:10px;margin-bottom:18px}.hero-copy-block{padding:16px;font-size:15px;line-height:1.6;border-radius:14px}.hero-copy-story .hero-copy-question{padding-left:10px}}
 @media(min-width:900px){.hero-offer{padding:32px clamp(24px,4vw,48px)}}
+
+/* Название и подпись на фотографии: стабильная центрированная композиция. */
+.hero-title{display:flex;flex-direction:column;align-items:center;gap:8px;padding-left:16px;padding-right:16px}
+.hero-title .from{width:100%;max-width:100%;padding:0;text-align:center;line-height:1.35;letter-spacing:.075em;text-wrap:balance}
+.hero-title h1{width:100%;margin:0;padding:0;text-align:center;font-size:min(19vw,12.5svh);line-height:1.04;white-space:nowrap}
+@media(min-width:900px){
+  .hero-title{position:absolute;left:0;right:0;bottom:0;margin:0;padding:0 24px clamp(28px,3vw,48px);gap:10px}
+  .hero-title .from{font-size:clamp(10px,.87vw,12px);white-space:nowrap}
+  .hero-title h1{font-size:clamp(60px,9.3vw,150px);line-height:1.04}
+}
 </style>
 </head>
 <body>
@@ -566,7 +576,7 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 <div class="hero-photo"><img alt="Лиля Миразимова" fetchpriority="high" height="1280" src="img/m/hero.webp" width="960"/></div>
 <div class="hero-title">
 <p class="from">Женский клуб Лилии Миразимовой в Telegram</p>
-<h1>между нами</h1>
+<h1>Между нами</h1>
 </div>
 <img alt="" class="torn" height="75" src="img/m/torn.webp" width="1400"/>
 </div>
@@ -580,7 +590,7 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
   </div>
   <div class="hero-copy-block hero-copy-intro">
     <p><strong>Я Лиля, психолог и поэт.</strong></p>
-    <p>«между нами» — пространство, где мы учимся слышать себя, доверять своим решениям и смелее пробовать новое.</p>
+    <p>«Между нами» — пространство, где мы учимся слышать себя, доверять своим решениям и смелее пробовать новое.</p>
     <p>Сюда можно прийти со своим вопросом. А можно потому, что у тебя всё хорошо и просто хочется узнать о себе что-нибудь ещё.</p>
   </div>
 </div>
@@ -691,7 +701,7 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 <img alt="" class="branch" height="960" loading="lazy" src="img/m/branch.webp" width="640"/>
 <img alt="" class="envelope" height="736" loading="lazy" src="img/m/envelope.webp" width="736"/>
 <p class="script env-h">1 990 ₽ в месяц</p>
-<a class="oval" data-cta="join" href="#join"><img alt="" height="520" loading="lazy" src="img/m/oval.webp" width="520"/><span style="white-space:normal;text-align:center;max-width:90%;line-height:1.15">Вступить в «между нами»</span></a>
+<a class="oval" data-cta="join" href="#join"><img alt="" height="520" loading="lazy" src="img/m/oval.webp" width="520"/><span style="white-space:normal;text-align:center;max-width:90%;line-height:1.15">Вступить в «Между нами»</span></a>
 </div>
 </section>
 </main>
