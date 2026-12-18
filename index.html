@@ -546,6 +546,17 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 .steps li{counter-increment:st;position:relative;padding:0 0 26px 54px;font-size:16px;line-height:1.65;color:var(--ink)}
 .steps li::before{content:counter(st);position:absolute;left:0;top:0;width:36px;height:36px;border:1.5px solid var(--red);border-radius:50%;font-weight:600;line-height:33px;text-align:center;color:var(--red)}
 .steps b{display:block;padding-top:4px;margin-bottom:4px;font-size:19px;font-weight:600;line-height:1.4;color:var(--brown)}
+
+/* Первый экран: смысловые блоки с сохранением палитры и типографики сайта. */
+.hero-offer .sub.sub{margin-bottom:20px}
+.hero-copy{width:100%;max-width:510px;margin:0 auto 20px;display:grid;gap:12px;text-align:left}
+.hero-copy-block{padding:18px 22px;border-radius:16px;font-size:16px;line-height:1.55;color:var(--ink);background:rgba(255,255,255,.44);border:1px solid rgba(74,39,28,.13);text-wrap:pretty}
+.hero-copy-block p+p{margin-top:8px}
+.hero-copy-story .hero-copy-question{margin-top:12px;padding:2px 0 2px 13px;border-left:2px solid var(--red);font-weight:600;color:var(--brown)}
+.hero-copy-intro{background:var(--paper)}
+.hero-copy-intro strong{font-weight:600;color:var(--brown)}
+@media(max-width:899px){.hero-copy{gap:10px;margin-bottom:18px}.hero-copy-block{padding:16px;font-size:15px;line-height:1.6;border-radius:14px}.hero-copy-story .hero-copy-question{padding-left:10px}}
+@media(min-width:900px){.hero-offer{padding:32px clamp(24px,4vw,48px)}}
 </style>
 </head>
 <body>
@@ -561,8 +572,18 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 </div>
 <div class="hero-offer">
 <p class="sub">А чего хочется тебе самой?</p>
-<p class="basis">Ты включаешь сериал и через пять минут понимаешь, что даже не смотришь. Тогда зачем включила? Может, просто нравится, когда кто-то говорит на фоне. Мне интересно замечать за собой такие вещи. А потом из этого иногда вырастает вопрос посерьёзнее. Почему я, например, так стараюсь быть хорошей, даже когда меня об этом никто не просит?</p>
-<p class="basis">Я Лиля, психолог и поэт. «между нами» — пространство, где мы учимся слышать себя, доверять своим решениям и смелее пробовать новое. Сюда можно прийти со своим вопросом. А можно потому, что у тебя всё хорошо и просто хочется узнать о себе что-нибудь ещё.</p>
+<div class="hero-copy">
+  <div class="hero-copy-block hero-copy-story">
+    <p>Ты включаешь сериал и через пять минут понимаешь, что даже не смотришь. Тогда зачем включила? Может, просто нравится, когда кто-то говорит на фоне.</p>
+    <p>Мне интересно замечать за собой такие вещи. А потом из этого иногда вырастает вопрос посерьёзнее.</p>
+    <p class="hero-copy-question">Почему я, например, так стараюсь быть хорошей, даже когда меня об этом никто не просит?</p>
+  </div>
+  <div class="hero-copy-block hero-copy-intro">
+    <p><strong>Я Лиля, психолог и поэт.</strong></p>
+    <p>«между нами» — пространство, где мы учимся слышать себя, доверять своим решениям и смелее пробовать новое.</p>
+    <p>Сюда можно прийти со своим вопросом. А можно потому, что у тебя всё хорошо и просто хочется узнать о себе что-нибудь ещё.</p>
+  </div>
+</div>
 <p class="hero-meta">1 990 ₽ в месяц</p>
 <a class="btn btn-red" data-cta="join" href="#join">Вступить в клуб</a>
 <a class="btn btn-line" href="#inside">Посмотреть, что внутри</a>
