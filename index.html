@@ -595,6 +595,25 @@ main .role .about-copy-block p+p{margin-top:12px}
   .about-copy-block{padding:16px 0}
   .hero-title .from{font-size:clamp(8px,2.1vw,10px)}
 }
+
+/* Первый экран: подпись отдельно под названием, без пересечения с рукописным шрифтом. */
+.hero-title{display:flex;flex-direction:column;align-items:center;gap:14px;padding-bottom:max(30px,calc(var(--t)*.48))}
+.hero-title h1{line-height:1.2}
+.hero-title .from{position:static;width:100%;max-width:100%;padding:0 10px;text-align:center;white-space:normal;line-height:1.4;font-size:clamp(10px,2.4vw,12px);letter-spacing:.075em}
+.hero-copy-intro .hero-statement{font-size:clamp(19px,4.7vw,23px);line-height:1.4;font-weight:600;color:var(--brown)}
+.hero-copy-intro .hero-statement+p{margin-top:12px}
+@media(min-width:900px){.hero-title{display:flex;gap:16px;padding:0 24px clamp(36px,4vw,62px)}.hero-title h1{font-size:min(10.2vw,155px);line-height:1.18}.hero-title .from{font-size:clamp(10px,.95vw,14px)}.hero-copy-intro .hero-statement{font-size:clamp(19px,1.8vw,25px)}}
+.brave .brave-copy{text-align:left;margin-top:22px}
+.brave-part{padding:16px 0;border-top:1px solid rgba(74,39,28,.16)}
+.brave-part:first-child{padding-top:0;border-top:0}
+.brave-part:last-child{padding-bottom:0}
+.brave-part p+p{margin-top:10px}
+.brave-part strong{font-weight:600;color:var(--brown)}
+.brave-part .brave-question{border-left:2px solid var(--red);padding-left:12px;color:var(--brown);font-weight:600}
+.brave-last{background:rgba(74,39,28,.04);border-radius:12px;padding:16px 14px!important;border-top:0;margin-top:10px}
+.start{margin-bottom:4px}
+.start .join-short{margin-top:10px}
+.join-fee{max-width:34em;margin:0 auto 12px;text-align:center;font-size:12px;line-height:1.5;color:var(--soft)}
 </style>
 </head>
 <body>
@@ -603,23 +622,22 @@ main .role .about-copy-block p+p{margin-top:12px}
 <div class="hero-top">
 <div class="hero-photo"><img alt="Лиля Миразимова" fetchpriority="high" height="1280" src="img/m/hero.webp" width="960"/></div>
 <div class="hero-title">
-<p class="from">Женский клуб Лилии Миразимовой в Telegram</p>
 <h1>Между нами</h1>
+<p class="from">Женский клуб Лилии Миразимовой</p>
 </div>
 <img alt="" class="torn" height="75" src="img/m/torn.webp" width="1400"/>
 </div>
 <div class="hero-offer">
 <p class="sub">А чего хочется тебе самой?</p>
 <div class="hero-copy">
+  <div class="hero-copy-block hero-copy-intro">
+    <p class="hero-statement">«Между нами» — пространство, где мы учимся слышать себя, доверять своим решениям и смелее пробовать новое.</p>
+    <p>Сюда можно прийти со своим вопросом. А можно потому, что у тебя всё хорошо и просто хочется узнать о себе что-нибудь ещё.</p>
+  </div>
   <div class="hero-copy-block hero-copy-story">
     <p>Ты включаешь сериал и через пять минут понимаешь, что даже не смотришь. Тогда зачем включила? Может, просто нравится, когда кто-то говорит на фоне.</p>
     <p>Мне интересно замечать за собой такие вещи. А потом из этого иногда вырастает вопрос посерьёзнее.</p>
     <p class="hero-copy-question">Почему я, например, так стараюсь быть хорошей, даже когда меня об этом никто не просит?</p>
-  </div>
-  <div class="hero-copy-block hero-copy-intro">
-    <p><strong>Я Лиля, психолог и поэт.</strong></p>
-    <p>«Между нами» — пространство, где мы учимся слышать себя, доверять своим решениям и смелее пробовать новое.</p>
-    <p>Сюда можно прийти со своим вопросом. А можно потому, что у тебя всё хорошо и просто хочется узнать о себе что-нибудь ещё.</p>
   </div>
 </div>
 <p class="hero-meta">1 990 ₽ в месяц</p>
@@ -689,7 +707,7 @@ main .role .about-copy-block p+p{margin-top:12px}
 </section>
 <div class="poems brave" id="brave">
 <h3><span class="script">Маленькая смелость</span></h3>
-<div class="copy"><p>Иногда вдруг понимаешь, что тебе хочется по-другому. Например, вернуться к тому, что когда-то любила, хотя с тех пор прошло много лет. Или сказать близкому, что для тебя важно, хотя раньше ты бы промолчала.</p><p>В клубе можно выбрать одну такую вещь и попробовать. Как это будет выглядеть и когда ты захочешь это сделать, решаешь сама. А потом спросишь себя: «Ну как мне было? Хочу ещё?»</p><p>Со временем мне хочется, чтобы тебе всё чаще приходило в голову «А как я сама хочу?» И чтобы, когда находишь ответ, у тебя было чуть больше смелости ему поверить.</p></div>
+<div class="copy brave-copy"><div class="brave-part"><p><strong>Иногда вдруг понимаешь, что тебе хочется по-другому.</strong></p><p>Например, вернуться к тому, что когда-то любила, хотя с тех пор прошло много лет. Или сказать близкому, что для тебя важно, хотя раньше ты бы промолчала.</p></div><div class="brave-part"><p>В клубе можно выбрать одну такую вещь и попробовать. Как это будет выглядеть и когда ты захочешь это сделать, решаешь сама.</p><p class="brave-question">А потом спросишь себя: «Ну как мне было? Хочу ещё?»</p></div><div class="brave-part brave-last"><p>Со временем мне хочется, чтобы тебе всё чаще приходило в голову: <strong>«А как я сама хочу?»</strong></p><p>И чтобы, когда находишь ответ, у тебя было чуть больше смелости ему поверить.</p></div></div>
 </div>
 </div>
 </div>
@@ -727,9 +745,7 @@ main .role .about-copy-block p+p{margin-top:12px}
 <img alt="" class="torn" height="75" loading="lazy" src="img/m/torn.webp" width="1400"/>
 <div class="start">
 <h2 class="h-sec" id="final-h">Как вступить</h2>
-<p><b>1 990 ₽ в месяц</b></p>
-<p>Кнопка откроет Tribute в Telegram. После оплаты бот даст доступ к закрытому каналу и чату. Начни с первого урока по теме месяца. А если сегодня хочется стихов, можно начать с них.</p>
-<p>В Tribute проверь, что выбран тариф на 1 месяц. Итоговую сумму с комиссией покажут до оплаты.</p>
+<p class="join-short">Закрытый канал и чат в Telegram.</p>
 </div>
 <div class="env">
 <img alt="" class="branch" height="960" loading="lazy" src="img/m/branch.webp" width="640"/>
@@ -737,6 +753,7 @@ main .role .about-copy-block p+p{margin-top:12px}
 <p class="script env-h">1 990 ₽ в месяц</p>
 <a class="oval" data-cta="join" href="#join"><img alt="" height="520" loading="lazy" src="img/m/oval.webp" width="520"/><span style="white-space:normal;text-align:center;max-width:90%;line-height:1.15">Вступить в «Между нами»</span></a>
 </div>
+<p class="env-note join-fee">Итоговую сумму с комиссией Tribute покажет до оплаты.</p>
 </section>
 <section aria-labelledby="faq-h" class="faq" id="faq">
 <div class="faq-in">
@@ -752,7 +769,7 @@ main .role .about-copy-block p+p{margin-top:12px}
 </div>
 <p class="ask-h script">Остались вопросы?</p>
 <p class="ask-t">Пиши в Telegram: @mari_loseva</p>
-<a class="btn btn-black" data-link="ask" href="#">Написать в поддержку</a><p class="test-t">Или начни с теста: <a href="https://florise-web.github.io/lilia-test/?s=site">«Нужен ли мне психолог?»</a></p>
+<a class="btn btn-black" data-link="ask" href="#">Написать в поддержку</a><p class="test-t">Или начни с теста: <a href="https://florise-web.github.io/lilia-test/?s=site">«А нужен ли мне психолог?»</a></p>
 </div>
 </section>
 </main>
