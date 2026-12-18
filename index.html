@@ -567,6 +567,34 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
   .hero-title .from{font-size:clamp(10px,.87vw,12px);white-space:nowrap}
   .hero-title h1{font-size:clamp(60px,9.3vw,150px);line-height:1.04}
 }
+
+/* Сохраняем исходную палитру и типографику, разделяем только длинные тексты. */
+.words-copy{max-width:34em;margin:28px auto 0;text-align:left}
+.words-copy .words-block{border-top:1px solid rgba(246,239,226,.32);padding:19px 0}
+.words-copy .words-block:last-child{padding-bottom:0}
+main .words .words-copy p{max-width:none;margin:0;font-size:16px;line-height:1.65;text-align:left;text-wrap:pretty}
+main .words .words-copy p+p{margin-top:12px}
+.words-copy strong,.about-copy-block strong{font-weight:600}
+.about-copy-block{padding:18px 0;border-top:1px solid rgba(246,239,226,.24)}
+.about-copy-block:first-of-type{margin-top:20px}
+.about-copy-block:last-child{padding-bottom:0}
+main .role .about-copy-block p{margin:0;font-family:var(--body);font-size:16px;font-weight:400;line-height:1.65}
+main .role .about-copy-block p+p{margin-top:12px}
+.join>.torn{top:-5px}
+.join{padding-top:56px}
+.faq{padding-top:48px}
+/* Подпись над второй частью рукописного названия, как в референсе. */
+@media(min-width:900px){
+  .hero-title{display:block;padding:0 24px clamp(28px,3vw,48px)}
+  .hero-title h1{font-size:min(11.2vw,170px);line-height:1.05}
+  .hero-title .from{position:absolute;right:7%;top:36%;width:auto;max-width:none;text-align:right;font-size:clamp(8px,.78vw,12px);line-height:1.3;letter-spacing:.06em;white-space:nowrap}
+}
+@media(max-width:899px){
+  .words-copy{margin-top:24px}
+  .words-copy .words-block{padding-top:16px;padding-bottom:16px}
+  .about-copy-block{padding:16px 0}
+  .hero-title .from{font-size:clamp(8px,2.1vw,10px)}
+}
 </style>
 </head>
 <body>
@@ -615,8 +643,17 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 </section>
 <section aria-labelledby="words-h" class="words" id="months">
 <h2 id="words-h">Одна тема на месяц. У каждой свой вопрос</h2>
-<p>Например, в теме «Моя следующая глава» мы смотрим, какие привычки и правила когда-то нам подходили и что хочется оставить с собой дальше. У одной всплывёт желание, о котором она давно забыла. Другая поймёт, что больше не хочет добиваться цели, которая когда-то казалась очень важной.</p>
-<p>Так и с другими темами. Если говорим об отношениях, кто-то думает о партнёре, а кто-то — о том, почему ей трудно сказать подруге, что она обиделась. Мне интересно, как из одного разговора у каждой получается что-то своё.</p>
+<div class="words-copy">
+  <div class="words-block">
+    <p>Например, в теме <strong>«Моя следующая глава»</strong> мы смотрим, какие привычки и правила когда-то нам подходили и что хочется оставить с собой дальше.</p>
+    <p>У одной всплывёт желание, о котором она давно забыла.</p>
+    <p>Другая поймёт, что больше не хочет добиваться цели, которая когда-то казалась очень важной.</p>
+  </div>
+  <div class="words-block">
+    <p><strong>Так и с другими темами.</strong> Если говорим об отношениях, кто-то думает о партнёре, а кто-то — о том, почему ей трудно сказать подруге, что она обиделась.</p>
+    <p>Мне интересно, как из одного разговора у каждой получается что-то своё.</p>
+  </div>
+</div>
 </section>
 <div class="collage">
 <img alt="" class="deco d-olive" height="711" loading="lazy" src="img/m/olive.webp" width="400"/>
@@ -668,12 +705,40 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 <h2 class="script" id="lili-h"><span>Лиля</span> <span>Миразимова</span></h2>
 </div>
 <div class="about-text">
-<div class="role"><p><b>Если мы ещё не знакомы</b></p><p>Я Лиля Миразимова. Возможно, ты знаешь меня как Лиа Жэ. Я пишу стихи со школы, веду блог больше десяти лет и с 2022 года выступаю со стихами.</p><p>После выступлений и публикаций женщины часто делились со мной своими историями. Мне хотелось лучше понимать, что с ними происходит и как можно помочь. Так я пришла в психологию. Сейчас я консультирую и продолжаю учиться. Я автор сборника «Пробуждение», окончила магистратуру по педагогике и прошла подготовку психолога-консультанта и обучение КПТ.</p></div>
+<div class="role">
+<p><b>Если мы ещё не знакомы</b></p>
+<div class="about-copy-block">
+  <p><strong>Я Лиля Миразимова.</strong> Возможно, ты знаешь меня как Лиа Жэ.</p>
+  <p>Я пишу стихи со школы, веду блог больше десяти лет и с 2022 года выступаю со стихами.</p>
+</div>
+<div class="about-copy-block">
+  <p>После выступлений и публикаций женщины часто делились со мной своими историями.</p>
+  <p>Мне хотелось лучше понимать, что с ними происходит и как можно помочь. <strong>Так я пришла в психологию.</strong></p>
+</div>
+<div class="about-copy-block">
+  <p>Сейчас я консультирую и продолжаю учиться.</p>
+  <p>Я автор сборника «Пробуждение», окончила магистратуру по педагогике и прошла подготовку психолога-консультанта и обучение КПТ.</p>
+</div>
+</div>
 </div>
 </div>
 </section>
-<section aria-labelledby="faq-h" class="faq" id="faq">
+<section aria-labelledby="final-h" class="join" id="join">
 <img alt="" class="torn" height="75" loading="lazy" src="img/m/torn.webp" width="1400"/>
+<div class="start">
+<h2 class="h-sec" id="final-h">Как вступить</h2>
+<p><b>1 990 ₽ в месяц</b></p>
+<p>Кнопка откроет Tribute в Telegram. После оплаты бот даст доступ к закрытому каналу и чату. Начни с первого урока по теме месяца. А если сегодня хочется стихов, можно начать с них.</p>
+<p>В Tribute проверь, что выбран тариф на 1 месяц. Итоговую сумму с комиссией покажут до оплаты.</p>
+</div>
+<div class="env">
+<img alt="" class="branch" height="960" loading="lazy" src="img/m/branch.webp" width="640"/>
+<img alt="" class="envelope" height="736" loading="lazy" src="img/m/envelope.webp" width="736"/>
+<p class="script env-h">1 990 ₽ в месяц</p>
+<a class="oval" data-cta="join" href="#join"><img alt="" height="520" loading="lazy" src="img/m/oval.webp" width="520"/><span style="white-space:normal;text-align:center;max-width:90%;line-height:1.15">Вступить в «Между нами»</span></a>
+</div>
+</section>
+<section aria-labelledby="faq-h" class="faq" id="faq">
 <div class="faq-in">
 <h2 id="faq-h">Частые вопросы</h2>
 <div class="faq-list">
@@ -688,20 +753,6 @@ main .okay>p{margin:20px auto 0;max-width:30em;font-size:17px;line-height:1.65}
 <p class="ask-h script">Остались вопросы?</p>
 <p class="ask-t">Пиши в Telegram: @mari_loseva</p>
 <a class="btn btn-black" data-link="ask" href="#">Написать в поддержку</a><p class="test-t">Или начни с теста: <a href="https://florise-web.github.io/lilia-test/?s=site">«Нужен ли мне психолог?»</a></p>
-</div>
-</section>
-<section aria-labelledby="final-h" class="join" id="join">
-<div class="start">
-<h2 class="h-sec" id="final-h">Как вступить</h2>
-<p><b>1 990 ₽ в месяц</b></p>
-<p>Кнопка откроет Tribute в Telegram. После оплаты бот даст доступ к закрытому каналу и чату. Начни с первого урока по теме месяца. А если сегодня хочется стихов, можно начать с них.</p>
-<p>В Tribute проверь, что выбран тариф на 1 месяц. Итоговую сумму с комиссией покажут до оплаты.</p>
-</div>
-<div class="env">
-<img alt="" class="branch" height="960" loading="lazy" src="img/m/branch.webp" width="640"/>
-<img alt="" class="envelope" height="736" loading="lazy" src="img/m/envelope.webp" width="736"/>
-<p class="script env-h">1 990 ₽ в месяц</p>
-<a class="oval" data-cta="join" href="#join"><img alt="" height="520" loading="lazy" src="img/m/oval.webp" width="520"/><span style="white-space:normal;text-align:center;max-width:90%;line-height:1.15">Вступить в «Между нами»</span></a>
 </div>
 </section>
 </main>
